@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #ffd6e8, #fff);
+  font-family: 'Patrick Hand', cursive;
+  text-align: center;
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.screen.active {
+  display: block;
+  animation: fade 1s;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 25px;
+  border: none;
+  background: #ff7eb3;
+  color: white;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button.pink {
+  background: hotpink;
+}
+
+.image, .polaroid {
+  width: 280px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.polaroid {
+  background: white;
+  padding: 15px;
+}
+
+.envelope {
+  width: 200px;
+  cursor: pointer;
+}
+
+.letter {
+  background: #fffafc;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 500px;
+  margin: auto;
+  font-family: 'Pacifico', cursive;
+}
+
+.song {
+  display: block;
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #ff4d88;
+  text-decoration: none;
+}
+
+@keyframes fade {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}

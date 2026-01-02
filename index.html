@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tanu 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="screen active" id="screen1">
+  <h1>Hello Tanu 💗</h1>
+  <p>Tujhasathi ek chotusa surprise ✨</p>
+  <button onclick="nextScreen(2)">Proceed</button>
+</div>
+
+<div class="screen" id="screen2">
+  <h2>Enter Password 🔐</h2>
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="checkPassword()">Unlock</button>
+  <p id="error"></p>
+</div>
+
+<div class="screen" id="screen3">
+  <img src="images/start-cat.jpg" class="image">
+  <button class="pink" onclick="nextScreen(4)">Proceed 💕</button>
+</div>
+
+<div class="screen" id="screen4">
+  <img src="images/envelope.png" class="envelope" onclick="nextScreen(5)">
+  <p>Open it 💌</p>
+</div>
+
+<div class="screen" id="screen5">
+  <div class="letter">
+    <p>
+      happpi happpii birthday my dear Tanudi 💖<br><br>
+      I pray that mahadev bless you with lots and lots and lots of happiness in life
+      and may all your dreams come true.<br><br>
+      Stay protected, stay safe.<br><br>
+      You are such a sweet person, a little girl with such a pure heart and soul.
+      May all evil people stay away from you! jk 😌 me hu na.<br><br>
+      I wish that you stay in my life till we get our nakli daato ka jabda ^-^<br><br>
+      Best wishes for your new year 💫<br>
+      Me hamesha hu teresath — ye baat kabhi mat bhulna 💗
+    </p>
+  </div>
+  <button onclick="nextScreen(6)">Next 📸</button>
+</div>
+
+<div class="screen" id="screen6">
+  <img src="images/memory1.jpg" class="polaroid">
+  <button onclick="nextScreen(7)">Next</button>
+</div>
+
+<div class="screen" id="screen7">
+  <img src="images/memory2.jpg" class="polaroid">
+  <button onclick="nextScreen(8)">Next</button>
+</div>
+
+<div class="screen" id="screen8">
+  <img src="images/memory3.jpg" class="polaroid">
+  <button onclick="nextScreen(9)">Next</button>
+</div>
+
+<div class="screen" id="screen9">
+  <img src="images/memory4.jpg" class="polaroid">
+  <button onclick="nextScreen(10)">One more 🎵</button>
+</div>
+
+<div class="screen" id="screen10">
+  <a href="https://youtu.be/0SvxFa0V4E8" target="_blank" class="song">🎶 This song is for you</a>
+  <img src="images/cakecat.jpg" class="image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
